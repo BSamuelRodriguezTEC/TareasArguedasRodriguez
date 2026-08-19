@@ -1,14 +1,15 @@
-# Archivo con exactamente 3 errores para Flake 8
+# Archivo corregido para cumplir con Flake 8
 
-import os, sys  # Error 1 (E401)
+import os
+import sys
 
 os.name
 sys.platform
 
 
-def multiplicar(a,b):  # Error 2 (E231)
+def multiplicar(a, b):
     resultado = a * b
     return resultado
 
 
-variable =  10  # Error 3 (E222)
+variable = 10
